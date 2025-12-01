@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "port": 8000,
+  "root": ".",
+  "open": true,
+  "ignore": ["node_modules", ".git", "*.swp"]
+}
